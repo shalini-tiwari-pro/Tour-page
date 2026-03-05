@@ -1,0 +1,96 @@
+.meal-main {
+    display: flex;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+.left-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    /* change from center */
+    padding-top: 120px;
+}
+.left-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.right-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    /* change from center */
+   
+    /* control top spacing manually */
+}
+
+.meal-form {
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* reduced from 18px */
+}
+
+.meal-form label {
+    font-size: 14px;
+    font-weight: 550;
+ 
+         
+            margin-bottom: 4px;
+            /* small spacing */
+      
+        
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.select-btn {
+    padding: 10px 18px;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.select-btn.active {
+    background-color: black;
+    color: white;
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.next-btn {
+    padding: 10px 40px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.back-btn {
+    padding: 10px 40px;
+    background-color: #ccc;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: 2px;
+}

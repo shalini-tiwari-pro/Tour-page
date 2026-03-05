@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+  
+    font-family: Arial, sans-serif;
+}
+
+/* Wrapper */
+.request-wrapper {
+    width: 100%;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+.logo>span{
+    font-size: 20px;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-right input {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Title */
+.page-title {
+    text-align: center;
+    padding: 50px 0 40px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-title h1 {
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+}
+
+/* Form Layout */
+.form-container {
+    width: 75%;
+    margin: 50px auto;
+}
+
+.form-group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    width: 220px;
+    font-size: 18px;
+}
+
+.input-section {
+    flex: 1;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Error */
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Submit Button */
+.submit-area {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.submit-area button {
+    background: black;
+    color: white;
+    padding: 12px 60px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-area button:hover {
+    opacity: 0.9;
+}
+.zikrme-logo-image{
+    width:55px ;
+    height:40px;
+  
+}

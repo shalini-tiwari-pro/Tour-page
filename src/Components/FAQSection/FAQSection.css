@@ -1,0 +1,134 @@
+.faq-main {
+    width: 85%;
+    margin: auto;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+/* heading */
+.faq-heading {
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+/* list */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* cards */
+.faq-card {
+    background: #ffffff;
+    padding: 18px 22px;
+    border-radius: 10px;
+
+    font-size: 18px;
+
+box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+}
+.faq-answer {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.35s ease;
+}
+
+.faq-answer-content {
+    background-color: #b6e7ef;
+    padding: 18px 25px;
+    border-radius: 0 0 12px 12px;
+    font-size: 18px;
+    color: #333;
+
+    
+    border: 1px solid #e2e2e2;
+    border-top: none;
+
+ 
+    box-shadow: 0px 4px 10px rgba(165, 9, 9, 0.08);
+
+  
+    margin-top: -5px;
+}
+/* Tablet Screens */
+@media (max-width: 1024px) {
+    .faq-main {
+        width: 92%;
+        margin-top: 70px;
+        margin-bottom: 70px;
+    }
+
+    .faq-heading {
+        font-size: 34px;
+        margin-bottom: 30px;
+    }
+
+    .faq-card {
+        font-size: 17px;
+        padding: 16px 20px;
+    }
+
+    .faq-answer-content {
+        font-size: 17px;
+        padding: 16px 20px;
+    }
+}
+
+
+/* Mobile Screens */
+@media (max-width: 768px) {
+    .faq-main {
+        width: 95%;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    .faq-heading {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .faq-list {
+        gap: 16px;
+    }
+
+    .faq-card {
+        font-size: 16px;
+        padding: 14px 16px;
+        border-radius: 8px;
+    }
+
+    .faq-answer-content {
+        font-size: 16px;
+        padding: 14px 16px;
+        border-radius: 0 0 8px 8px;
+    }
+}
+
+
+/* Small Mobile Screens */
+@media (max-width: 480px) {
+    .faq-main {
+        width: 96%;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    .faq-heading {
+        font-size: 24px;
+    }
+
+    .faq-card {
+        font-size: 15px;
+        padding: 12px 14px;
+    }
+
+    .faq-answer-content {
+        font-size: 15px;
+        padding: 12px 14px;
+    }
+}

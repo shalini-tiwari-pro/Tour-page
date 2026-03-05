@@ -1,0 +1,180 @@
+.packages-section {
+    padding: 70px 80px;
+  
+}
+
+/* ================= HEADER ================= */
+
+.packages-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 50px;
+    
+}
+
+.packages-header h2 {
+    font-size: 45px;
+    font-weight: 700;
+    font-family:samibolt;
+}
+
+.view-more-btn {
+    position: absolute;
+    right: 0;
+    padding: 8px 18px;
+    background: #1fa2d6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ================= GRID ================= */
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* ================= CARD ================= */
+
+.package-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-4px);
+}
+
+.package-card img {
+    width: 90%;
+     margin-left: 20px;
+     margin-top: 20px;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* ================= CONTENT ================= */
+
+.package-content {
+    padding: 15px 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.package-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.package-content p {
+    font-size: 14px;
+    color: #333;
+}
+
+/* View details */
+.details-btn {
+    margin-top: 10px;
+   text-align: center;
+    color: #1fa2d6;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+    .packages-section {
+        padding: 50px 40px;
+    }
+
+    .packages-header h2 {
+        font-size: 36px;
+    }
+
+    .packages-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .package-card img {
+        width: 92%;
+        margin-left: 4%;
+        height: 170px;
+    }
+}
+
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  
+
+    .packages-header {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .packages-header h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .view-more-btn {
+        position: static;
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .packages-grid {
+       margin-left:40px;
+        gap: 25px;
+    }
+
+    .package-card img {
+        width: 94%;
+        margin-left: 3%;
+        height: 160px;
+    }
+
+    .package-content h3 {
+        font-size: 15px;
+    }
+
+    .package-content p {
+        font-size: 13px;
+    }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+    .packages-section {
+        padding: 30px 15px;
+    }
+
+    .packages-header h2 {
+        font-size: 24px;
+    }
+
+    .package-card img {
+        width: 96%;
+        margin-left: 2%;
+        height: 150px;
+    }
+
+    .package-content {
+        padding: 12px 14px 16px;
+    }
+
+    .details-btn {
+        font-size: 14px;
+    }
+}

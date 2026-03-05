@@ -1,0 +1,70 @@
+.festival-container {
+    padding: 60px 80px;
+
+}
+
+.festival-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 600;
+    color: #131111;
+}
+
+.festival-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.festival-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.festival-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.15);
+}
+
+.festival-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.festival-content {
+    padding: 20px;
+}
+
+.festival-content h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #080708;
+}
+
+.festival-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .festival-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .festival-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .festival-container {
+        padding: 40px 20px;
+    }
+}

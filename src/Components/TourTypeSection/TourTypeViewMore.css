@@ -1,0 +1,75 @@
+.trip-main-tour {
+    width: 90%;
+    margin: auto;
+    margin-top: 80px;
+    font-family: "Times New Roman", serif;
+}
+
+.trip-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+/* ===== GRID ===== */
+.trip-grid-tour {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+.trip-card-tour {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.trip-card-tour:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.trip-card-tour img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.trip-info-tour {
+    padding: 14px;
+}
+
+.trip-info-tour h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.trip-info-tour p {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #555;
+}
+
+/* ===== responsive ===== */
+@media (max-width: 1024px) {
+    .trip-grid-tour {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .trip-grid-tour {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .trip-grid-tour {
+        grid-template-columns: 1fr;
+    }
+}

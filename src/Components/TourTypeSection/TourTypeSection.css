@@ -1,0 +1,145 @@
+.tour-section {
+    width: 100%;
+    padding: 60px 80px;
+    background: #f8fbfd;
+    text-align: center;
+}
+
+/* heading */
+.tour-heading {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    font-family: samibolt;
+}
+
+/* ========================= */
+/* MAIN TOP CARD */
+/* ========================= */
+
+.tour-main-card {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background: #eaf6ff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.tour-main-card img {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.tour-main-content {
+    text-align: left;
+}
+
+.tour-main-content h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.tour-main-content p {
+    color: #444;
+    line-height: 1.5;
+}
+
+/* ========================= */
+/* BOTTOM ROW */
+/* ========================= */
+
+.tour-bottom-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.arrow-left,.arrow-right {
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* thumbnails grid */
+.tour-grid {
+    display: flex;
+    gap: 25px;
+}
+
+/* thumbnail */
+.tour-thumb {
+    width: 140px;
+    height: 110px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tour-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* text overlay */
+.tour-thumb span {
+    position: absolute;
+    bottom: 6px;
+    left: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* hover */
+.tour-thumb:hover {
+    transform: translateY(-4px);
+}
+
+/* active */
+.tour-thumb.active {
+    outline: 3px solid #2196f3;
+}
+
+/* ========================= */
+/* VIEW MORE BUTTON */
+/* ========================= */
+
+.view-more {
+    margin-top: 30px;
+    padding: 10px 28px;
+    background: #1fa2d6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 900px) {
+
+    .tour-main-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tour-main-content {
+        text-align: center;
+    }
+
+    .tour-grid {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

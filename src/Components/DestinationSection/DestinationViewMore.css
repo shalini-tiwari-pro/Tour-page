@@ -1,0 +1,126 @@
+.destination-exploremore-main-div {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    overflow: hidden;
+    margin: auto;
+    gap: 10px;
+    margin-top: 20px;
+
+    height: auto;
+    /* ← important */
+
+}
+
+.destination-explore-more-card {
+    width: 390px;
+    height: 250px;
+    overflow: hidden;
+
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: white;
+    margin: auto;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+
+
+}
+
+.destination-explore-more-card:hover {
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+    transform: scale(1.02)
+}
+
+.destination-explore-more-img {
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 210px;
+    width: 360px;
+
+    border-radius: 10px 10px 0px 0px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+
+}
+
+.destination-explore-more-img>span {
+    font-size: 50px;
+    position: absolute;
+    top: 90px;
+    left: 100px;
+    color: white;
+    font-weight: 700;
+    font-family: poppins;
+}
+
+
+
+
+
+
+.destination-explore-more-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.destination-explore-more-card p:nth-child(2) {
+    text-align: center;
+    font-weight: bold;
+    line-height: 25px;
+    margin-top: 20px;
+
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .destination-exploremore-main-div {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .destination-explore-more-card {
+        flex: 0 0 100%;
+        scroll-snap-align: start;
+        margin: auto;
+        height: 450px;
+
+    }
+
+
+    .destination-explore-more-img {
+        height: 300px
+    }
+
+
+}
+
+@media (max-width: 600px) {
+
+    .destination-explore-more-card {
+        flex: 0 0 100%;
+        max-width: 100%;
+        height: 350px;
+    }
+
+
+    .destination-explore-more-img {
+        height: 200px;
+    }
+
+
+
+
+
+
+}

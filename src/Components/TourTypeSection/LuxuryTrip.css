@@ -1,0 +1,70 @@
+.luxury-container {
+    padding: 60px 80px;
+    background: linear-gradient(to right, #f8f8f8, #f0f2f5);
+}
+
+.luxury-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 600;
+    color: #222;
+}
+
+.luxury-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.luxury-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.luxury-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+.luxury-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.luxury-content {
+    padding: 22px;
+}
+
+.luxury-content h3 {
+    font-size: 20px;
+    margin-bottom: 14px;
+    color: #111;
+}
+
+.luxury-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .luxury-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .luxury-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .luxury-container {
+        padding: 40px 20px;
+    }
+}

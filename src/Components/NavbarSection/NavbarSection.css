@@ -1,0 +1,186 @@
+/* ==============================
+   NAVBAR BASE
+============================== */
+/* ===== GLOBAL FIX ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.main-navbar-section-div {
+    width: 100%;
+    background: rgba(15, 14, 14, 0.25);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar-div {
+    height: 70px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ==============================
+   LOGO
+============================== */
+
+.logo-image-div {
+    width: 100px;
+    height: 60px;
+}
+
+.logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+}
+
+/* ==============================
+   DESKTOP MENU
+============================== */
+
+.middle-section-div {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+
+}
+
+.main-section {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar-link {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/* buttons */
+
+.signup-login-section-div {
+    display: flex;
+    gap: 12px;
+}
+
+.signup-btn,
+.login-btn {
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: none;
+    background: #2ca4ea;
+    color: white;
+    cursor: pointer;
+}
+
+/* hamburger hidden on desktop */
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: rgb(26, 3, 3);
+    cursor: pointer;
+    position: relative;
+    z-index: 2000;
+    /* ⭐ ABOVE overlay */
+}
+
+body {
+    overflow-x: hidden;
+}
+
+@media (max-width: 992px) {
+    .navbar-div {
+        padding: 0 18px;
+    }
+}
+
+/* ==============================
+   MOBILE SIDEBAR
+============================== */
+@media (max-width: 992px) {
+
+    .hamburger {
+        display: block;
+        position: relative;
+        z-index: 2000;
+    }
+
+    /* ===== SIDEBAR PANEL ===== */
+    .middle-section-div {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 270px;
+        height: 100vh;
+        background: #fff;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 100px 25px 40px;
+        gap: 25px;
+
+        /* ⭐ hidden completely */
+        transform: translateX(100%);
+        visibility: hidden;
+        pointer-events: none;
+
+        transition: transform 0.35s ease;
+        z-index: 1500;
+    }
+
+    /* ⭐ SHOW ONLY AFTER CLICK */
+    .middle-section-div.open {
+        transform: translateX(0);
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    /* links vertical */
+    .main-section {
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .navbar-link {
+        color: #222;
+    }
+
+    /* buttons below */
+    .signup-login-section-div {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .signup-btn,
+    .login-btn {
+        width: 100%;
+    }
+
+    /* overlay */
+    .nav-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 1400;
+    }
+}

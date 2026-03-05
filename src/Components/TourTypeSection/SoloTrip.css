@@ -1,0 +1,72 @@
+.solo-main {
+    width: 90%;
+    margin: auto;
+    margin-top: 80px;
+    font-family: "Times New Roman", serif;
+}
+
+.solo-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 45px;
+}
+
+/* ===== GRID ===== */
+.solo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* ===== CARD ===== */
+.solo-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+
+    transition: all 0.35s ease;
+}
+
+.solo-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* image */
+.solo-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* content */
+.solo-content {
+    padding: 18px;
+}
+
+.solo-content h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.solo-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ===== responsive ===== */
+@media (max-width: 1024px) {
+    .solo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .solo-grid {
+        grid-template-columns: 1fr;
+    }
+}

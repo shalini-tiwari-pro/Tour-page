@@ -1,0 +1,101 @@
+.what-container {
+    padding: 60px 80px;
+    background: #fff;
+    font-family: sans-serif;
+}
+
+/* Headings */
+.main-heading {
+    font-size: 70px;
+    text-align: center;
+    font-family: serif;
+    color: #5a2b2b;
+    margin-bottom: 10px;
+}
+
+.sub-heading {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #5a2b2b;
+}
+
+/* 2 column layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:  60px;
+
+    align-items: start;
+    /* ⭐ FIX: prevents neighbour stretching */
+}
+
+/* Accordion box */
+.accordion {
+    border: 2px solid #222;
+    border-radius: 10px;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    background: #fff;
+        position: relative;
+            height: 65px;
+            /* same height as closed card */
+            overflow: visible;
+}
+
+/* Header */
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Arrow */
+.arrow-icon{
+    font-size: 14px;
+}
+
+/* Content */
+.accordion-content {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* ===== FINAL FIX : no layout movement ===== */
+
+
+
+/* make dropdown float (not push layout) */
+.accordion-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+   
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 6px;
+    z-index: 100;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-heading {
+        font-size: 40px;
+    }
+}

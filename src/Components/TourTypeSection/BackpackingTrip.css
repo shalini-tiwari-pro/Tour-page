@@ -1,0 +1,70 @@
+.backpacking-container {
+    padding: 60px 80px;
+
+}
+
+.backpacking-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 600;
+    color: #222;
+}
+
+.backpacking-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.backpacking-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.backpacking-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.15);
+}
+
+.backpacking-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.backpacking-content {
+    padding: 20px;
+}
+
+.backpacking-content h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.backpacking-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .backpacking-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .backpacking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .backpacking-container {
+        padding: 40px 20px;
+    }
+}

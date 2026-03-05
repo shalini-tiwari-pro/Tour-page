@@ -1,0 +1,121 @@
+/* Background */
+.success-container {
+    height: 100vh;
+    background: #eef1f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.success-box {
+    width: 550px;
+    background: #f5f6f7;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    animation: fadeInScale 0.6s ease forwards;
+}
+
+/* Check Animation Wrapper */
+.checkmark-wrapper {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(145deg, #5fd38d, #1faa75);
+    border-radius: 16px;
+    margin: 0 auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: bounce 1s ease;
+}
+
+/* Checkmark */
+.checkmark {
+    width: 25px;
+    height: 45px;
+    border-right: 5px solid white;
+    border-bottom: 5px solid white;
+    transform: rotate(45deg);
+    animation: drawCheck 0.6s ease forwards;
+}
+
+/* Title */
+.success-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Text */
+.success-text {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #333;
+}
+.success-btn-div{
+    display: flex;
+        width: 300px;
+        margin: auto;
+        gap: 10px;
+        margin-top: 20px;
+        justify-content: space-between;
+   
+}
+/* Button */
+.home-btn {
+   width:130px;
+    padding: 12px;
+    background: linear-gradient(to right, #2f5bd3, #3f6be0);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    opacity: 0.9;
+}
+
+/* Animations */
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounce {
+    0% {
+        transform: scale(0.5);
+    }
+
+    60% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes drawCheck {
+    from {
+        opacity: 0;
+        transform: rotate(45deg) scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotate(45deg) scale(1);
+    }
+}

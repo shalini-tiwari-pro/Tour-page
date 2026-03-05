@@ -1,0 +1,66 @@
+.navbar {
+    width: 100%;
+    height: 70px;
+    padding: 0 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+/* left */
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.navbar-left h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* right */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar-right a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* search */
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 5px 10px;
+    gap: 6px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-icon {
+    font-size: 16px;
+    color: #777;
+}
+.zikrme-logo-image {
+    width: 55px;
+    height: 40px;
+
+}

@@ -1,0 +1,113 @@
+.support-main {
+    display: flex;
+   
+    font-family: Arial, sans-serif;
+}
+
+.left-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;;
+}
+
+.left-section h1 {
+    font-size: 38px;
+    font-weight: bold;
+    width: 70%;
+}
+
+.right-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.support-form {
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.support-form label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.support-form input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.support-form input:focus {
+    border: 1px solid black;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.select-btn {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #eee;
+    cursor: pointer;
+}
+
+.select-btn.active {
+    background: black;
+    color: white;
+    border: 1px solid black;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: -6px;
+}
+
+.navigation-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+    width:350px
+}
+
+.back-btn{
+  
+        border-radius: 6px;
+        border: 1px solid #aaa;
+        background: #ddd;
+        cursor: pointer;
+        margin-bottom: 25px;
+}
+.reset-btn {
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    background: #ddd;
+    cursor: pointer;
+}
+
+.submit-btn {
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}

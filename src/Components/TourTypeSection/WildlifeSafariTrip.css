@@ -1,0 +1,70 @@
+.wildlife-container {
+    padding: 60px 80px;
+
+}
+
+.wildlife-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 600;
+    color: #1b3d1b;
+}
+
+.wildlife-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.wildlife-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wildlife-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.15);
+}
+
+.wildlife-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.wildlife-content {
+    padding: 20px;
+}
+
+.wildlife-content h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #1b3d1b;
+}
+
+.wildlife-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .wildlife-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .wildlife-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wildlife-container {
+        padding: 40px 20px;
+    }
+}

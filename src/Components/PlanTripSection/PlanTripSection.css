@@ -1,0 +1,22 @@
+.plan-main {
+    width: 90%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+/* heading */
+.plan-heading {
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* list */
+.plan-list {
+    list-style-type: disc;
+    padding-left: 60px;
+    font-size: 22px;
+    line-height: 40px;
+}

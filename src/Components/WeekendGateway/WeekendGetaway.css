@@ -1,0 +1,117 @@
+/* ===== Main ===== */
+.weekend-main {
+    width: 100%;
+    padding: 60px 0 100px;
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    background: #f5f5f5;
+    overflow: hidden;
+}
+
+/* ===== Heading ===== */
+.weekend-heading {
+    font-size: 60px;
+    margin-bottom: 40px;
+    font-family: samibold;
+}
+
+/* ===== Carousel ===== */
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Card ===== */
+.card {
+    position: absolute;
+    width: 270px;
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.6s ease;
+    opacity: 0.6;
+    filter: blur(3px);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ===== Text ===== */
+.card-text {
+    position: absolute;
+    bottom: 20px;
+    left: 80px;
+    color: white;
+}
+
+.card-text h3 {
+    margin: 0;
+    font-size: 28px;
+  
+}
+
+.card-text p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ===== Center ===== */
+.center {
+    transform: translateX(0px) scale(1.2);
+    z-index: 5;
+    opacity: 1;
+    filter: blur(0px);
+}
+
+/* ===== Left ===== */
+.left1 {
+    transform: translateX(-240px) scale(0.9);
+    z-index: 4;
+}
+
+.left2 {
+    transform: translateX(-460px) scale(0.75);
+    z-index: 3;
+}
+
+/* ===== Right ===== */
+.right1 {
+    transform: translateX(240px) scale(0.9);
+    z-index: 4;
+}
+
+.right2 {
+    transform: translateX(460px) scale(0.75);
+    z-index: 3;
+}
+
+/* ===== Bottom Buttons ===== */
+.buttons-weekendgetway {
+    position: absolute;
+    bottom: -70px;
+    display: flex;
+    gap: 20px;
+}
+
+.buttons-weekendgetway button {
+    padding: 13px;
+    font-size: 22px;
+    border: none;
+    background: rgb(30, 165, 210);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons-weekendgetway button:hover {
+    background: #333;
+}

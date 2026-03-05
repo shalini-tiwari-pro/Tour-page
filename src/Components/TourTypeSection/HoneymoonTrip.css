@@ -1,0 +1,70 @@
+.honeymoon-container {
+    padding: 60px 80px;
+    background-color: #fdf4f7;
+}
+
+.honeymoon-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 600;
+    color: #222;
+}
+
+.honeymoon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.honeymoon-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.honeymoon-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.honeymoon-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.honeymoon-content {
+    padding: 22px;
+}
+
+.honeymoon-content h3 {
+    font-size: 20px;
+    margin-bottom: 14px;
+    color: #111;
+}
+
+.honeymoon-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .honeymoon-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .honeymoon-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .honeymoon-container {
+        padding: 40px 20px;
+    }
+}

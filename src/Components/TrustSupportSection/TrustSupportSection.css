@@ -1,0 +1,71 @@
+.trust-cta-main {
+    width: 95%;
+    margin: auto;
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+
+
+/* ================= TRUST SECTION ================= */
+
+.trust-section {
+    margin-bottom: 90px;
+}
+
+.trust-heading {
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.trust-list {
+    font-size: 22px;
+    line-height: 38px;
+    padding-left: 55px;
+    margin-left: 50px;
+}
+
+
+/* ================= CTA SECTION ================= */
+
+.cta-section {
+    text-align: center;
+}
+
+.cta-heading {
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.cta-sub {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* buttons row */
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+ 
+}
+
+.cta-buttons button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px 50px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cta-buttons button:hover{
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+        transform: scale(1.05)
+}
